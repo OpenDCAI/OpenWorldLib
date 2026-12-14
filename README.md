@@ -3,6 +3,9 @@
 <img src="https://github.com/user-attachments/assets/0521e467-681f-42bd-853c-bee16a309e9d" alt="openworldlib_logo" width="90%" />
 
 #### Welcome to join us open-source world model project ! <!-- omit in toc -->
+
+*OpenWorldLib defines a set of tasks for world models and sets the direction for future work. [3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A) and subsequent projects build on this roadmap by designing concrete solutions for specific tasks. We will continue to share updates on world model research in this repository.*
+
 ---
 
 <a href="https://github.com/OpenDCAI/OpenWorldLib"><img alt="Build" src="https://img.shields.io/github/stars/OpenDCAI/OpenWorldLib"></a> <!-- License --> <a href="https://github.com/OpenDCAI/OpenWorldLib/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/OpenDCAI/OpenWorldLib"></a> <!-- GitHub Issues --> <a href="https://github.com/OpenDCAI/OpenWorldLib/issues"><img alt="Issues" src="https://img.shields.io/github/issues/OpenDCAI/OpenWorldLib"></a>
