@@ -158,6 +158,7 @@
 - **WorldCam** · [[Paper]](https://arxiv.org/pdf/2603.16871) [[Code]](https://github.com/cvlab-kaist/WorldCam)
 - **Genie 3** · [[Project]](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) real-time interactive worlds navigable for several minutes
 - **Genie 4** · [[Project]](https://deepmind.google/models/genie/) [[Announcement]](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/) real-time world simulation with native audio and natural-language steering; research preview for trusted testers
+- **Frameboy (World Labs Atlas)** · [[Project]](https://worldlabs.ai/blog/atlas-realtime) real-time research preview of an optimized Atlas variant that streams camera-controlled views to the browser at up to 15 fps
 - **World-in-Context: Interactive Video World Modeling with In-Context Conditioning** · [[Paper]](https://arxiv.org/abs/2610.33169) [[Repository]](https://github.com/aigc3d/World-in-Context) [[Project]](https://haroldchen19.github.io/WiC-site/) shared token conditioning for view, action, and camera control; code and weights pending release
 - **Code World Model 2.0** · [[Paper]](https://arxiv.org/abs/2611.22925) [[Code]](https://github.com/inclusionAI/CodeWorldModel) renders video from a simplified scene that controls camera and object motion
 - **JiT-World: Just-in-Time Worlds** · [[Paper]](https://arxiv.org/abs/2612.22951) [[Code]](https://github.com/TencentARC/JiT-World) uses a coding agent to extend a 3D scene as the user explores and a streaming video model to render it
@@ -538,6 +539,7 @@
 - **BEVWorld** · [[Paper]](https://arxiv.org/pdf/2407.05679) [[Code]](#)
 - **UnO** · [[Paper]](https://arxiv.org/pdf/2406.08691) [[Code]](#)
 - **Waymo World Model** · [[Project]](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/) interactive camera and lidar simulation built on Genie 3
+- **Minimal World Model v0.2** · [[Project]](https://www.minimal.tech/blog/world-model-v02) tests driving policies in simulated cities with moving traffic, pedestrians and replayable driving scenarios
 - **LoopDrive** · [[Paper]](https://arxiv.org/abs/2612.06316) [[Code]](https://github.com/AFARI-Research/LoopDrive) reuses selected transformer blocks to reduce model size in end-to-end driving
 </details>
 
