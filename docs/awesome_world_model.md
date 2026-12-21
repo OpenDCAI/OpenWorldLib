@@ -159,6 +159,9 @@
 - **Genie 3** · [[Project]](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) real-time interactive worlds navigable for several minutes
 - **Genie 4** · [[Project]](https://deepmind.google/models/genie/) [[Announcement]](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/) real-time world simulation with native audio and natural-language steering; research preview for trusted testers
 - **World-in-Context: Interactive Video World Modeling with In-Context Conditioning** · [[Paper]](https://arxiv.org/abs/2610.33169) [[Repository]](https://github.com/aigc3d/World-in-Context) [[Project]](https://haroldchen19.github.io/WiC-site/) shared token conditioning for view, action, and camera control; code and weights pending release
+- **Code World Model 2.0** · [[Paper]](https://arxiv.org/abs/2611.22925) [[Code]](https://github.com/inclusionAI/CodeWorldModel) renders video from a simplified scene that controls camera and object motion
+- **JiT-World: Just-in-Time Worlds** · [[Paper]](https://arxiv.org/abs/2612.22951) [[Code]](https://github.com/TencentARC/JiT-World) uses a coding agent to extend a 3D scene as the user explores and a streaming video model to render it
+- **FastFrames** · [[Paper]](https://arxiv.org/abs/2611.23226) [[Code]](https://github.com/apple-aiml-research/ml-fastframes) uses two-step autoregressive video diffusion for low-latency generation
 </details>
 
 <details>
@@ -172,6 +175,7 @@
 - **Context-as-Memory** · [[Paper]](https://arxiv.org/pdf/2506.03141) [[Code]](#)
 - **ShotStream** · [[Paper]](https://arxiv.org/pdf/2603.25746) [[Code]](https://github.com/KlingAIResearch/ShotStream)
 - **WorldCast: World-Consistent Character Video Generation with Large-Angle Camera Control** · [[Paper]](https://arxiv.org/abs/2610.33135) [[Code]](https://github.com/PixCtrol/WorldCast) [[Project]](https://pixctrol.github.io/WorldCast/) geometry-guided camera trajectories and character memory across large viewpoint changes
+- **Surround** · [[Paper]](https://arxiv.org/abs/2612.22924) [[Code]](https://github.com/facebookresearch/surround) uses persistent 3D conditioning to generate camera-controllable 360° video from sparse views
 </details>
 
 #### navigation video generation
@@ -219,6 +223,8 @@
 - **GammaWorld** · [[Paper]](https://arxiv.org/abs/2605.28816) [[Code]](https://github.com/nv-tlabs/Gamma-World)
 - **WorldPilot** · [[Paper]](https://arxiv.org/abs/2606.12403) [[Code]](https://github.com/ZefuLin/WorldPilot)
 - **Warp-as-History** · [[Paper]](https://arxiv.org/abs/2605.15182) [[Code]](https://github.com/yyfz/Warp-as-History)
+- **NoPeWorld: Non-penetrating World Models** · [[Paper]](https://arxiv.org/abs/2611.27963) [[Code]](https://github.com/yuhangdai427/NoPeWorld) helps video world models avoid moving through obstacles and tests collision handling with NoPeBench
+- **Seoul World Model 2** · [[Paper]](https://arxiv.org/abs/2612.05086) [[Repository]](https://github.com/naver-ai/seoul-world-model-2) plans and simulates city events in Seoul from natural-language questions (code and weights pending release)
 </details>
 
 #### (long-term) video generation
@@ -251,6 +257,8 @@
 - **longcat-video** · [[Paper]](#) [[Code]](https://github.com/meituan-longcat/LongCat-Video)
 - **Pretrained Video Generative Models as World Simulators** · [[Paper]](https://arxiv.org/pdf/2502.07825) [[Code]](#)
 - **SFP** · [[Paper]](https://arxiv.org/abs/2510.04020) [[Code]](#)
+- **MovieRoll** · [[Paper]](https://arxiv.org/abs/2611.21339) [[Code]](https://github.com/Tencent-Hunyuan/MovieRoll) generates long videos from text or an initial image with control over single events or sequences of events
+- **StateWeaver** · [[Paper]](https://arxiv.org/abs/2611.34290) [[Code]](https://github.com/ghost233lism/StateWeaver) tracks changes to characters, props and scenes to maintain continuity across shots in long videos
 </details>
 
 #### audio generation
@@ -262,6 +270,8 @@
 - **MMAudio** · [[Paper]](https://arxiv.org/pdf/2412.15322) [[Code]](https://github.com/hkchengrex/MMAudio)
 - **AudioGenie** · [[Paper]](https://arxiv.org/pdf/2505.22053) [[Code]](#)
 - **LTX-2** · [[Paper]](https://arxiv.org/pdf/2601.03233) [[Code]](https://github.com/Lightricks/LTX-2)
+- **Duo** · [[Paper]](https://arxiv.org/abs/2611.15131) [[Code]](https://github.com/inclusionAI/Duo) processes incoming audio and video while generating responses, allowing users to interrupt mid-conversation
+- **SenseNova-Realita** · [[Code]](https://github.com/OpenSenseNova/SenseNova-Realita) streams synchronized audio and video for interactive digital humans
 </details>
 
 #### brain signal
@@ -356,6 +366,7 @@
 - **DROID-W** · [[Paper]](https://arxiv.org/pdf/2603.19076) [[Code]](https://github.com/MoyangLi00/DROID-W)
 - **VGGT-World** · [[Paper]](https://arxiv.org/pdf/2603.12655) [[Code]](#)
 - **Marble 1.1 Plus** · [[Paper]](https://radiancefields.com/world-labs-releases-marble-1.1-and-marble-1.1-plus) [[Code]](#)
+- **LingBot-Map 2.0** · [[Paper]](https://arxiv.org/abs/2611.36099) [[Code]](https://github.com/Robbyant/lingbot-map-v2) revisits earlier observations to reduce drift during streaming 3D reconstruction
 </details>
 
 #### 4D generation
@@ -375,6 +386,7 @@
 - **4K4DGen** · [[Paper]](https://arxiv.org/pdf/2406.13527) [[Code]](https://github.com/ShadowIterator/4K4DGen)
 - **RynnWorld-4D** · [[Paper]](https://arxiv.org/abs/2607.06559) [[Code]](https://github.com/alibaba-damo-academy/RynnWorld-4D) 4D embodied world models for robotic manipulation
 - **Learning the 4D World through Point Trajectory Forecasting (VPM)** · [[Paper]](https://arxiv.org/abs/2610.28594) [[Code]](https://github.com/rootyJeon/VPM) [[Project]](https://rootyjeon.github.io/video-point-model/) joint multi-view video and persistent 3D point-trajectory forecasting
+- **π⁴: A Foundation Model for 4D Scene Geometry and Motion** · [[Paper]](https://arxiv.org/abs/2611.23144) [[Code]](https://github.com/yyfz/Pi4) estimates scene geometry and motion jointly from video
 </details>
 
 #### Simulator
@@ -390,6 +402,7 @@
 - **Worldlab** · [[Paper]](#) [[Code]](https://github.com/Twynzen/worldlab.git)
 - **WorldGrow** · [[Paper]](https://arxiv.org/abs/2510.21682) [[Code]](https://github.com/world-grow/WorldGrow)
 - **InteractiveWorld: A Verifiable Human-Centric Environment for Building Better Interactive MLLM Assistants** · [[Paper]](https://arxiv.org/abs/2610.33966) [[Code]](https://github.com/facebookresearch/InteractiveWorld) closed-loop human-assistant simulation with state-based rewards and InteractiveBench
+- **InSpatio-R2S2R** · [[Paper]](https://arxiv.org/abs/2612.21930) [[Code]](https://github.com/inspatio/InSpatio-R2S2R) recreates real manipulation tasks in simulation to train policies for deployment on physical robots
 </details>
 
 #### Joint-Embedding Predictive Architecture (JEPA)
@@ -410,6 +423,11 @@
 - **LeWorldModel** · [[Paper]](https://arxiv.org/pdf/2603.19312v1) [[Code]](https://github.com/lucas-maes/le-wm)
 - **Think-JEPA** · [[Paper]](https://arxiv.org/pdf/2603.22281) [[Code]](#)
 - **LaLa-World: Scaling Latent World Models with Natural Language Actions** · [[Paper]](https://arxiv.org/abs/2610.27851) [[Code]](https://github.com/junha1125/LaLa-World) [[Project]](https://june-page.github.io/lala-world/) language-conditioned latent prediction across heterogeneous action spaces for planning and policy learning
+- **SADL: On the Demand-Supply Geometry of Representation Collapse** · [[Paper]](https://arxiv.org/abs/2611.21596) [[Code]](https://github.com/zju3dv/SADL) regularizes the encoder when it loses distinctions between inputs needed by the JEPA projector
+- **Fast-JEPA** · [[Paper]](https://arxiv.org/abs/2611.25927) [[Code]](https://github.com/DeepCybo-PhysAI/Fast-JEPA) proposes goal-directed actions and predicts their final states directly to reduce planning latency
+- **SE-JEPA** · [[Paper]](https://arxiv.org/abs/2611.39434) [[Code]](https://github.com/Celveen/SE-JEPA) adapts a latent world model across deployment episodes while preserving pretrained knowledge
+- **360°-JEPA** · [[Paper]](https://arxiv.org/abs/2612.22573) [[Code]](https://github.com/DeepCybo-PhysAI/360-JEPA) learns panoramic geometry by predicting features under camera rotations and evaluates them on 360RepBench
+- **Roll-JEPA** · [[Code]](https://github.com/teee000/Roll-JEPA) trains a shared predictor on short sequences of robot actions to learn long-horizon policies across LIBERO tasks
 </details>
 
 ---
@@ -435,6 +453,8 @@
 - **StoryMem** · [[Paper]](https://arxiv.org/pdf/2512.19539) [[Code]](https://github.com/Kevin-thu/StoryMem)
 - **DiT-Mem** · [[Paper]](https://arxiv.org/pdf/2511.19229) [[Code]](https://github.com/Thrcle421/DiT-Mem)
 - **MosaicMem** · [[Paper]](https://arxiv.org/pdf/2603.17117) [[Code]](#)
+- **Nostos** · [[Paper]](https://arxiv.org/abs/2612.04759) [[Repository]](https://github.com/BinCVER/nostos) projects memories of earlier views into the current camera frame to preserve places on return visits (reader weights available, source code pending)
+- **EverWorld** · [[Paper]](https://arxiv.org/abs/2612.08518) [[Code]](https://github.com/Goya-ye/Everworld_main) retrieves earlier views to keep locations consistent across clips as characters revisit them
 </details>
 
 ---
@@ -499,6 +519,7 @@
 <summary><strong> embodied ai with 3D generation </strong></summary>
 
 - **PointWorld** · [[Paper]](https://arxiv.org/pdf/2601.03782) [[Code]](https://github.com/NVlabs/PointWorld)
+- **StereoViT** · [[Paper]](https://arxiv.org/abs/2612.07985) [[Code]](https://github.com/cvg/stereovit) estimates metric depth from stereo images for robot manipulation of transparent and reflective objects
 </details>
 
 #### auto-driving
@@ -517,6 +538,7 @@
 - **BEVWorld** · [[Paper]](https://arxiv.org/pdf/2407.05679) [[Code]](#)
 - **UnO** · [[Paper]](https://arxiv.org/pdf/2406.08691) [[Code]](#)
 - **Waymo World Model** · [[Project]](https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/) interactive camera and lidar simulation built on Genie 3
+- **LoopDrive** · [[Paper]](https://arxiv.org/abs/2612.06316) [[Code]](https://github.com/AFARI-Research/LoopDrive) reuses selected transformer blocks to reduce model size in end-to-end driving
 </details>
 
 ---
@@ -543,6 +565,7 @@
 - **Look and Tell** · [[Paper]](https://arxiv.org/pdf/2510.22672) [[Access]](https://huggingface.co/datasets/annadeichler/KTH-ARIA-referential)
 - **WildWorld** · [[Paper]](https://arxiv.org/pdf/2603.23497) [[Code]](https://github.com/ShandaAI/WildWorld)
 - **Sekai** · [[Paper]](https://arxiv.org/pdf/2506.15675) [[Code]](https://github.com/Lixsp11/sekai-codebase)
+- **WorldRender** · [[Paper]](https://arxiv.org/abs/2612.11702) [[Code]](https://github.com/TencentARC/WorldRender) pairs videos with scene proxies at different levels of detail for controllable video generation
 </details>
 
 <details>
@@ -565,6 +588,7 @@
 - **Motion-Bench** · [[Paper]](https://arxiv.org/pdf/2501.02955) [[Code]](https://github.com/zai-org/MotionBench)
 - **OpenMM-Arena** · [[Code]](https://github.com/OpenEnvision-Lab/OpenMM-Arena)
 - **Human-MME: A Holistic Evaluation Benchmark for Human-Centric Multimodal Large Language Models** · [[Paper]](https://arxiv.org/abs/2509.26165) [[Code]](https://github.com/Yuan-Hou/Human-MME)
+- **PhysCapBench** · [[Paper]](https://arxiv.org/abs/2611.16424) [[Code]](https://github.com/hfwang2001/PhysCapBench) tests whether video captions capture physical interactions, state changes and temporal order
 </details>
 
 <details>
@@ -576,6 +600,7 @@
 - **Wbench** · [[Paper]](https://arxiv.org/abs/2605.25874) [[Code]](https://github.com/meituan-longcat/WBench) benchmark for multi-turn interactive video generation evaluation
 - **RoboJudge: Multimodal Language Models as Judges for Embodied Video Generation** · [[Paper]](https://arxiv.org/abs/2610.27782) [[Code]](https://github.com/Sphere-AI-Lab/RoboJudge) [[Project]](https://spherelab.ai/RoboJudge/) human-aligned evaluation of physical adherence and instruction alignment in embodied rollouts
 - **StreamEval: Evaluating Interactive Streaming Video Generation Models** · [[Paper]](https://arxiv.org/abs/2610.28402) [[Code]](https://github.com/StreamEval/StreamEval) [[Project]](https://streameval.ai/) streaming interaction benchmark measuring request execution, state consistency, visual fidelity, and audiovisual coordination
+- **WorldAA** · [[Paper]](https://arxiv.org/abs/2612.13258) [[Code]](https://github.com/MassLab-SII/WorldAAKit) evaluates world models across four task categories and eight capability dimensions with WorldAAKit
 </details>
 
 <details>
@@ -597,6 +622,7 @@
 
 - **4DWorldBench** · [[Paper]](https://arxiv.org/pdf/2511.19836v1) [[Code]](#)
 - **Widerange4D** · [[Paper]](https://arxiv.org/pdf/2503.13435) [[Code]](https://github.com/Gen-Verse/WideRange4D)
+- **DriveMirror** · [[Paper]](https://arxiv.org/abs/2612.29442) [[Code]](https://github.com/H-EmbodVis/DriveMirror) evaluates whether models can turn driving footage and language instructions into executable simulation scenes
 </details>
 
 <details>
@@ -670,6 +696,7 @@
 - **minWM** · [[Paper]](https://arxiv.org/pdf/2605.30263) [[Code]](https://github.com/shengshu-ai/minWM)
 - **OpenWAM** · [[Paper]](https://arxiv.org/abs/2609.07398) [[Code]](https://github.com/OpenWAM-Official/OpenWAM) modular world-action-model training, evaluation, and open checkpoints
 - **nano-world-model** · [[Paper]](#) [[Code]](https://github.com/simchowitzlabpublic/nano-world-model/tree/main) a great world model training framework
+- **CleanJepa** · [[Code]](https://github.com/HappyFox001/CleanJepa) modular PyTorch implementations of image, video and multimodal JEPAs and action-conditioned latent world models
 </details>
 
 #### Other
