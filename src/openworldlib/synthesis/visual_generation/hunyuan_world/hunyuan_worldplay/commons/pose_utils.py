@@ -133,7 +133,7 @@ def pose_to_input(pose_data, latent_num: int, tps: bool = False):
         c2w = np.array(pose_json[t_key]["extrinsic"])
         w2c = np.linalg.inv(c2w)
         w2c_list.append(w2c)
-        intrinsic = np.array(pose_json[t_key]["K"])
+        intrinsic = np.array(pose_json[t_key]["K"], dtype=np.float64)
         intrinsic[0, 0] /= intrinsic[0, 2] * 2
         intrinsic[1, 1] /= intrinsic[1, 2] * 2
         intrinsic[0, 2] = 0.5
